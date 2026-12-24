@@ -31,7 +31,7 @@ ChronoPro is a simple and user-friendly Android Stopwatch application developed 
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone https://github.com/govindmaurya541/ChronoPro.git
    ```
 
 2. Open the project in Android Studio.
